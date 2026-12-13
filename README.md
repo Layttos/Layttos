@@ -19,7 +19,7 @@
 
 <p align="center">
   <small>
-    👋 To introduce myself, I am Louison HACHEMI, 19 years old and a <strong>Computer Science student</strong> at the <a href="https://univ-rouen.fr">University of Rouen</a><br> (and the <a href="https://www.mtu.ie/">Munster Technological University</a>)
+    👋 To introduce myself, I am Louison HACHEMI, 19 years old and a <strong>Computer Science student</strong> at the <a href="https://www.mtu.ie/">Munster Technological University</a>
     💻 I do code some programs. You can check some in the <a href="https://github.com/Layttos?tab=repositories"><strong>Repository tab</strong></a><br>
     🎵 You can see the music I'm currently listening to on my <a href="https://last.fm/user/Layttos">Last.FM page</a><br>
     💬 Do not hesitate to contact me at <a href="mailto:contact@layttos.dev">contact@layttos.dev</a> or <a href="mailto:louison.hachemi@univ-rouen.fr">louison.hachemi@univ-rouen.fr</a>
